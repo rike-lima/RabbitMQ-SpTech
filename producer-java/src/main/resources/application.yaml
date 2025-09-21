@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  docker:
+    compose:
+      enabled: true
+      file: compose.yaml
+      lifecycle-management: start-and-stop
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: myuser
+    password: secret

@@ -1,0 +1,30 @@
+# =========================
+# Node.js (consumer JS)
+# =========================
+**/node_modules/
+**/.env
+**/.env.*
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Java / Maven (producer)
+# =========================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+
+# =========================
+# IDEs / Editors
+# =========================
+# IntelliJ
+.idea/
+*.iml
+# VS Code
+.vscode/
